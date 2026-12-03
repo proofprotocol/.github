@@ -12,7 +12,7 @@ Proof Protocol defines what valid proof is, how evidence is captured, how proof 
 
 The agentic economy may settle on crypto rails. It trusts on proof rails. ProofRegister is the public registry. ProofStamp is the certification signal.
 
-Maintained under the emerging governance of the **Proof Economy Standards Alliance (PESA)**, with practitioner-led, vendor-neutral intent. Vendors may contribute. They do not govern.
+Maintained by **Craig Thomas Ellrod**. Governance is planned to move to the **Proof Economy Standards Alliance (PESA)**, a practitioner-led, vendor-neutral body that is not yet formed. Vendors may contribute. They do not govern.
 
 ---
 
@@ -130,7 +130,7 @@ The following artifacts may be useful evidence, but by themselves do not establi
 
 ## Governance
 
-The Proof Protocol specification suite is currently maintained by **Craig Thomas Ellrod** as founder while the **Proof Economy Standards Alliance (PESA)** governance structure is being established.
+The Proof Protocol specification suite is currently maintained by **Craig Thomas Ellrod** as founder until the **Proof Economy Standards Alliance (PESA)**, which is planned and not yet formed, is established.
 
 The intended governance model is practitioner-led and vendor-neutral:
 
@@ -139,7 +139,7 @@ The intended governance model is practitioner-led and vendor-neutral:
 - certification authority is separated from vendor self-attestation; and
 - governance, recusal, disclosure, and integrity requirements are defined separately from technical interoperability.
 
-PESA: [proofeconomy.foundation](https://proofeconomy.foundation)
+PESA (planned): [proofeconomy.foundation](https://proofeconomy.foundation)
 
 ---
 
@@ -182,7 +182,7 @@ The Apache License 2.0 does not grant trademark rights in **Proof Protocol™**,
 
 | | |
 |---|---|
-| Proof Economy Standards Alliance | [proofeconomy.foundation](https://proofeconomy.foundation) |
+| Proof Economy Standards Alliance (planned) | [proofeconomy.foundation](https://proofeconomy.foundation) |
 | ProofRegister | [proofregister.com](https://proofregister.com) |
 | ProofRegister API | [api.proofregister.com/v1](https://api.proofregister.com/v1/) |
 | Proof Protocol | [proofprotocol.io](https://proofprotocol.io) |
