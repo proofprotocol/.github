@@ -130,7 +130,7 @@ The following artifacts may be useful evidence, but by themselves do not establi
 
 ## Governance
 
-The Proof Protocol specification suite is currently maintained by **Craig Thomas Ellrod** as founding sponsor while the **Proof Economy Standards Alliance (PESA)** governance structure is being established.
+The Proof Protocol specification suite is currently maintained by **Craig Thomas Ellrod** as founder while the **Proof Economy Standards Alliance (PESA)** governance structure is being established.
 
 The intended governance model is practitioner-led and vendor-neutral:
 
