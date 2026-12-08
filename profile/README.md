@@ -4,7 +4,7 @@
 
 > **Agents and humans do not trust agents. They trust proof.**
 
-The Proof Protocol is an open technical specification suite for cryptographic, independently witnessed, tamper-evident proof of AI and security-system behavior. Every specification is published under **CC BY 4.0** (earlier releases under the Apache License 2.0), so anyone can implement, extend, integrate and build on it with attribution. **PP-SPEC-001** is the canonical architectural root. Forks are welcome but must be renamed, so the foundational definition does not fragment.
+The Proof Protocol is an open technical specification suite for cryptographic, independently witnessed, tamper-evident proof of AI and security-system behavior. Every specification is published under **CC BY 4.0**, so anyone can implement, extend, integrate and build on it with attribution. **PP-SPEC-001** is the canonical architectural root. Forks are welcome but must be renamed, so the foundational definition does not fragment.
 
 Proof Protocol defines what valid proof is, how evidence is captured, how proof is assembled, how it is anchored, and how efficacy is measured across human-operated security tools and autonomous agentic AI systems.
 
@@ -35,7 +35,7 @@ Proof Protocol uses a numbered specification family. Published specifications ar
 | 77 | [ProofSwarm: The Dead Canary Protocol](https://github.com/proofprotocol/PP-SPEC-077-DEAD-CANARY-PROTOCOL) | PP-SPEC-077 | v0.7.4 | Draft | CC BY 4.0 | [10.5281/zenodo.23347914](https://doi.org/10.5281/zenodo.23347914) |
 | 78 | [No Bros Jail Mode Protocol: The Jailed Canary Protocol](https://github.com/proofprotocol/PP-SPEC-078-NO-BROS-JAIL-MODE-PROTOCOL) | PP-SPEC-078 | v0.2.3 | Draft | CC BY 4.0 | [10.5281/zenodo.23347986](https://doi.org/10.5281/zenodo.23347986) |
 
-Authored by Craig Ellrod. Redistributions must retain NOTICE.md attribution to Craig Ellrod and Proof Protocol. Specification text is licensed under CC BY 4.0 from PP-SPEC-077 v0.8.2 and PP-SPEC-078 v0.2.4; earlier versions under the Apache License 2.0 (Proof Protocol License 1.1, Part A6). Acknowledgements: Tricia Wang and Jim Schwoebel, for the name "No Bros Jail Mode Protocol"; Josh Waldrep (Pipelabs), for his later receipt-based verification work.
+Authored by Craig Ellrod. Redistributions must retain NOTICE.md attribution to Craig Ellrod and Proof Protocol. Specification text is licensed under CC BY 4.0. Acknowledgements: Tricia Wang and Jim Schwoebel, for the name "No Bros Jail Mode Protocol"; Josh Waldrep (Pipelabs), for his later receipt-based verification work.
 
 ### How the pieces fit
 
@@ -47,9 +47,9 @@ No external framework is required. A Proof Protocol implementation may use one f
 
 ### Licensing model
 
-**PP-SPEC-001 is the canonical architectural root.** It is published under **CC BY 4.0** (earlier releases under the Apache License 2.0). Anyone may implement, redistribute or modify it. Modified versions must be renamed and may not use the Proof Protocol marks (Proof Protocol License 1.0, Part A3), so there is only one Proof Protocol specification.
+**PP-SPEC-001 is the canonical architectural root.** It is published under **CC BY 4.0**. Anyone may implement, redistribute or modify it. Modified versions must be renamed and may not use the Proof Protocol marks, so there is only one Proof Protocol specification.
 
-All implementation, interoperability and mapping specifications are also licensed under CC BY 4.0, with earlier releases under the Apache License 2.0.
+All implementation, interoperability and mapping specifications are also licensed under CC BY 4.0.
 
 The license applies to the specification text, not ownership of external frameworks or their underlying intellectual property. Referenced frameworks retain their respective upstream rights and licenses.
 
@@ -166,13 +166,13 @@ Registry API: [api.proofregister.com/v1/records](https://api.proofregister.com/v
 
 ## Licensing
 
-Every Proof Protocol repository is licensed under the [Proof Protocol License 1.1](https://github.com/proofprotocol/LICENSE). Specification versions released before October 23, 2026 are licensed under the Apache License 2.0, and those grants are not withdrawn (Part A6). Later versions are licensed under CC BY 4.0; each repository's CHANGELOG.md names its first CC BY 4.0 version. Patent terms are in Part A2 and each repository's PATENT-SCHEDULE.md, and use of the marks in TRADEMARKS.md. Software is proprietary. External frameworks, identifiers, trademarks, and source materials retain their own upstream ownership and licensing.
+Every Proof Protocol specification is licensed under CC BY 4.0 (see [LICENSE](https://github.com/proofprotocol/LICENSE)). CC BY 4.0 grants no patent or trademark rights; patent claims are reserved, and use of the marks is covered by TRADEMARKS.md. External frameworks, identifiers, trademarks, and source materials retain their own upstream ownership and licensing.
 
 Copyright: **Craig Thomas Ellrod**
 
-Attribution: redistributions must retain NOTICE.md, crediting Craig Ellrod, and must mark changed files, as the Apache License 2.0 and CC BY 4.0 require.
+Attribution: redistributions must retain NOTICE.md, crediting Craig Ellrod, and must mark changed files, as CC BY 4.0 requires.
 
-Neither the Apache License 2.0 nor CC BY 4.0 grants trademark rights in **Proof Protocol™**, **ProofStamp™**, **ProofRegister™**, **Proof Economy™**, or related marks.
+CC BY 4.0 grants no trademark rights in **Proof Protocol™**, **ProofStamp™**, **ProofRegister™**, **Proof Economy™**, or related marks.
 
 ---
 
